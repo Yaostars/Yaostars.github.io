@@ -28,7 +28,7 @@ python3 -m http.server 8000
 
 Z.AI logo：使用 `assets/Z_black.svg`（你的原文件，透明底、未做修改），显示在 Experience 区块最右侧；深色主题自动反色。
 
-Zhipu AI logo 已接入：官方图 `zhipu logo.png` 经自动去白底、裁边后存为 `assets/zhipu.png`（透明底黑色标志，深色主题自动反色），显示在 Experience 区块最右侧、与文字列右缘对齐。
+机构标志：使用 `assets/Z_black.svg`（你的原文件，透明底、未做修改），显示在 Experience 区块最右侧、与文字列右缘对齐；深色主题自动反色。
 
 ## 日常维护
 
